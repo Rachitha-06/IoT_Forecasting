@@ -1,0 +1,9 @@
+Model,Family,Scored,RMSE,MAE,MAPE_%,Mean latency (ms),p95 latency (ms),p99 latency (ms),Throughput (pred/s),Budget used (%),Artifact (KB),In-memory (MB),Fit time (s),Source
+XGBoost,Machine Learning,19440,0.2804,0.1072,7.69,12.1184,14.5168,17.2348,82.5,0.028725,813.5,3.23,1.11,fitted
+Random Forest,Machine Learning,19440,0.2825,0.1062,7.44,258.4577,167.281,196.5557,3.9,0.327593,32126.5,38.07,16.4,fitted
+ARIMA,Statistical,19440,0.2943,0.1209,12.87,23.4892,27.9191,31.7077,42.6,0.052846,0.3,0.0,27.78,fitted
+Naive Persistence,Baseline,19440,0.2955,0.0965,6.39,0.0373,0.0444,0.1266,26841.9,0.000211,0.0,0.0,0.0,fitted
+LSTM,Deep Learning,19440,0.2982,0.1282,11.92,2.3569,3.405,4.7713,424.3,0.007952,20.4,0.04,17.52,fitted
+Holt-Winters,Statistical,19440,0.3019,0.1283,12.9,0.2268,0.3285,0.6073,4408.6,0.001012,11.7,0.0,41.62,fitted
+1D-CNN,Deep Learning,19440,0.465,0.2873,35.3,1.5421,2.5156,3.4254,648.5,0.005709,4.6,0.01,5.89,fitted
+Moving Average,Baseline,19440,0.4763,0.2215,18.79,0.0756,0.1044,0.2077,13230.2,0.000346,0.0,0.0,0.0,fitted

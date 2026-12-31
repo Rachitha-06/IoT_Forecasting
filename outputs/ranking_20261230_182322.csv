@@ -1,0 +1,2 @@
+Model,Family,Validation RMSE,Validation MAE,Gate 1 (beats Naive),p99 latency (ms),Saved file (KB),In-memory (MB),Fit time (s),Gate 2 (device),passed,accuracy,latency,size,training,scalability,robustness,total,seed_std,rank_spread,cap_shift,Rank,Test RMSE (reported once)
+XGBoost,Machine Learning,0.2057,0.0696,pass,17.2348,813.5,3.23,1.11,pass,True,100.0,100.0,100.0,100.0,56.25,100.0,91.25,0.0,0.7071067811865476,1.0,1,0.2804

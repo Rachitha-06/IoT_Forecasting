@@ -1,0 +1,9 @@
+Model,RMSE single fit,RMSE weekly refit,Change (%)
+Naive Persistence,0.2096,0.2096,0.0
+Moving Average,0.353,0.353,0.0
+ARIMA,0.2165,0.2138,-1.25
+Holt-Winters,0.2217,0.2215,-0.09
+XGBoost,0.2057,0.2059,0.1
+Random Forest,0.2066,0.2064,-0.1
+LSTM,0.213,0.2127,-0.14
+1D-CNN,0.364,0.361,-0.82

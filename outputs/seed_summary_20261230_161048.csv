@@ -1,0 +1,9 @@
+Family,Model,mean,std,min,max
+Baseline,Moving Average,0.353,0.0,0.353,0.353
+Baseline,Naive Persistence,0.2096,0.0,0.2096,0.2096
+Deep Learning,1D-CNN,0.35136,0.0173028321381212,0.3294,0.3732
+Deep Learning,LSTM,0.21753999999999998,0.004296277458451687,0.213,0.2222
+Machine Learning,Random Forest,0.2072,0.00043011626335212166,0.2066,0.2077
+Machine Learning,XGBoost,0.2057,0.0,0.2057,0.2057
+Statistical,ARIMA,0.2165,0.0,0.2165,0.2165
+Statistical,Holt-Winters,0.2217,0.0,0.2217,0.2217

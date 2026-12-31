@@ -1,0 +1,13 @@
+Model,Setting,Validation RMSE
+Random Forest,trees = 100,0.2065
+Random Forest,trees = 200,0.2066
+Random Forest,trees = 400,0.2066
+XGBoost,trees = 150,0.206
+XGBoost,trees = 300,0.2057
+XGBoost,trees = 600,0.2052
+Random Forest,lags = 5,0.2071
+Random Forest,lags = 10,0.2066
+Random Forest,lags = 20,0.2068
+LSTM,hidden units = 16,0.214
+LSTM,hidden units = 32,0.213
+LSTM,hidden units = 64,0.2145

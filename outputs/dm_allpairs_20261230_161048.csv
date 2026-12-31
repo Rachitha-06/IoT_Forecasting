@@ -1,0 +1,29 @@
+Model 1,Model 2,DM stat (positive: model 1 worse),p-value,p-value (Holm),Significant after Holm
+Naive Persistence,Moving Average,-8.308,0.0,0.0,yes
+Naive Persistence,ARIMA,-5.774,0.0,0.0,yes
+Naive Persistence,Holt-Winters,-16.411,0.0,0.0,yes
+Naive Persistence,XGBoost,1.118,0.2636,0.7909,no
+Naive Persistence,Random Forest,0.871,0.384,0.7909,no
+Naive Persistence,LSTM,-1.6,0.1096,0.4386,no
+Naive Persistence,1D-CNN,-10.04,0.0,0.0,yes
+Moving Average,ARIMA,7.856,0.0,0.0,yes
+Moving Average,Holt-Winters,7.792,0.0,0.0,yes
+Moving Average,XGBoost,8.237,0.0,0.0,yes
+Moving Average,Random Forest,8.191,0.0,0.0,yes
+Moving Average,LSTM,8.201,0.0,0.0,yes
+Moving Average,1D-CNN,-2.106,0.0352,0.2114,no
+ARIMA,Holt-Winters,-3.354,0.0008,0.0082,yes
+ARIMA,XGBoost,3.31,0.0009,0.0084,yes
+ARIMA,Random Forest,3.112,0.0019,0.0148,yes
+ARIMA,LSTM,1.764,0.0777,0.3883,no
+ARIMA,1D-CNN,-9.549,0.0,0.0,yes
+Holt-Winters,XGBoost,4.496,0.0,0.0001,yes
+Holt-Winters,Random Forest,4.275,0.0,0.0002,yes
+Holt-Winters,LSTM,3.733,0.0002,0.0023,yes
+Holt-Winters,1D-CNN,-9.461,0.0,0.0,yes
+XGBoost,Random Forest,-0.755,0.45,0.7909,no
+XGBoost,LSTM,-3.371,0.0007,0.0082,yes
+XGBoost,1D-CNN,-10.109,0.0,0.0,yes
+Random Forest,LSTM,-2.88,0.004,0.0279,yes
+Random Forest,1D-CNN,-10.073,0.0,0.0,yes
+LSTM,1D-CNN,-10.046,0.0,0.0,yes

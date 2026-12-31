@@ -1,0 +1,26 @@
+# Core data and plotting
+pandas
+numpy
+matplotlib
+
+# Classical machine learning and statistics
+scikit-learn          # Random Forest
+statsmodels           # ARIMA and Holt-Winters
+joblib                # saving and loading fitted models
+xgboost               # XGBoost model
+
+# Deep learning (LSTM and 1D-CNN). Large download.
+torch
+
+# MQTT client for the streaming pipeline.
+# Pinned below 2.0 because stream.py uses the paho 1.x API.
+paho-mqtt<2
+
+# Memory measurement for the streaming benchmark
+psutil
+
+# Dataset download (optional; without it the local copy is used)
+ucimlrepo
+
+# Dashboards
+streamlit>=1.37

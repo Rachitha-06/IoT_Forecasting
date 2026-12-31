@@ -1,0 +1,8 @@
+Model,Mean DM stat vs Naive,Seeds with p < 0.05,p (first seed),p (Holm across models)
+Moving Average,8.308,5 of 5,0.0,0.0
+ARIMA,5.774,5 of 5,0.0,0.0
+Holt-Winters,16.411,5 of 5,0.0,0.0
+XGBoost,-1.118,0 of 5,0.2636,0.5273
+Random Forest,-0.697,0 of 5,0.384,0.5273
+LSTM,3.393,4 of 5,0.1096,0.3289
+1D-CNN,9.706,5 of 5,0.0,0.0

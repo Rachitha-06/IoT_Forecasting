@@ -1,0 +1,3 @@
+Model,Epochs now,Test RMSE now,Epochs chosen on validation,Test RMSE with chosen epochs
+LSTM,5,0.2982,19,0.2788
+1D-CNN,5,0.465,20,0.371

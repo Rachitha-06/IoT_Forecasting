@@ -1,0 +1,11 @@
+model,max_depth,val_RMSE,val_MAE,val_MAPE_%
+Random Forest,4,0.2211,0.1004,15.56
+Random Forest,6,0.2106,0.0785,9.37
+Random Forest,8,0.2082,0.0715,7.13
+Random Forest,10,0.2066,0.0677,6.34
+Random Forest,14,0.207,0.0686,6.7
+XGBoost,3,0.2092,0.0731,7.67
+XGBoost,4,0.2069,0.0707,7.25
+XGBoost,5,0.2057,0.0696,7.12
+XGBoost,6,0.2045,0.0692,7.12
+XGBoost,8,0.2061,0.0695,6.75

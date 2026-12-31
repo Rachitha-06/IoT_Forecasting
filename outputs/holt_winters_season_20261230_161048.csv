@@ -1,0 +1,4 @@
+Holt-Winters setting,Validation RMSE
+daily additive season,0.2217
+trend only,0.2095
+damped trend only,0.2095

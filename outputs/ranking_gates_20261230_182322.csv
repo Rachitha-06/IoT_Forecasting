@@ -1,0 +1,8 @@
+Model,Family,Validation RMSE,Validation MAE,Gate 1 (beats Naive),p99 latency (ms),Saved file (KB),In-memory (MB),Fit time (s),Gate 2 (device),passed
+XGBoost,Machine Learning,0.2057,0.0696,pass,17.2348,813.5,3.23,1.11,pass,True
+Random Forest,Machine Learning,0.2066,0.0677,pass,196.5557,32126.5,38.07,16.4,fail: over storage limit,False
+LSTM,Deep Learning,0.213,0.077,fail,4.7713,20.4,0.04,17.52,pass,False
+ARIMA,Statistical,0.2165,0.0992,fail,31.7077,0.3,0.0,27.78,pass,False
+Holt-Winters,Statistical,0.2217,0.097,fail,0.6073,11.7,0.0,41.62,pass,False
+Moving Average,Baseline,0.353,0.1436,fail,0.2077,0.0,0.0,0.0,pass,False
+1D-CNN,Deep Learning,0.364,0.2073,fail,3.4254,4.6,0.01,5.89,pass,False
