@@ -1,0 +1,23 @@
+# Core (Phases 0-4)
+pandas
+numpy
+matplotlib
+scikit-learn
+statsmodels
+joblib
+ucimlrepo
+
+# Gradient boosting (XGBoost model)
+xgboost
+
+# Deep learning (LSTM, 1D-CNN). Large download; without it those two are skipped.
+torch
+
+# Phase 2-4 MQTT client. Pinned below 2.0 to match the paho 1.x code in stream.py.
+paho-mqtt<2
+
+# Phase 4 memory measurement
+psutil
+
+# Live dashboard (Phase 5). Needs 1.37 or newer.
+streamlit>=1.37
